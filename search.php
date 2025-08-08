@@ -31,6 +31,7 @@ background-color:rgb(226, 146, 146);
 <label for="nom">Nom du consultant</label>
 <input type = "text" id="nom" name="nom" required>
 <button type="submit">search</button>
+    <button type="button" onclick="window.location.href='insertConsultant.php'">Add Consultant</button>
 
 </form>  
 
